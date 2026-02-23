@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Drive Mad Adventure</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#ff3c00">
+</head>
+<body>
+
+<h1>🚗 Drive Mad Adventure</h1>
+
+<div class="hud">
+  <span id="score">Score: 0</span>
+  <span id="fuel">Fuel: 100%</span>
+</div>
+
+<canvas id="gameCanvas" width="900" height="400"></canvas>
+<div class="controls">
+  <button id="farJumpBtn">🚀 FAR JUMP</button>
+</div>
+
+
+<p>
+  ⬅ Left | ➡ Right | ⬆ Jump | 🅱 Big Jump | ⬇ Brake
+</p>
+
+<button onclick="location.reload()">🔄 Restart</button>
+
+<script src="script.js"></script>
+</body>
+</html>
